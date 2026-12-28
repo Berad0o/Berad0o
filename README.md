@@ -1,6 +1,6 @@
 # Olá, eu sou o Berado 👋
 
-Mexo inteligência artificial, automação e DIY.
+Mexo com inteligência artificial, automação e DIY.
 
 ## Projeto em destaque
 
