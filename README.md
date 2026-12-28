@@ -1,12 +1,12 @@
 # Olá, eu sou o Berado 👋
 
-Gosto de inteligência artificial, automação e de fazer aparelhos diferentes trabalharem juntos.
+Mexo inteligência artificial, automação e DIY.
 
 ## Projeto em destaque
 
 ### [Winee](https://github.com/Berad0o/Projeto-Winee)
 
-Assistente de voz em português que transforma um celular Android parado no "cérebro" da casa e controla o computador.
+Assistente de voz em PTBR que transforma um celular Android parado no "cérebro" da casa.
 
 [![Tela da Winee no computador](https://raw.githubusercontent.com/Berad0o/Projeto-Winee/main/docs/imagens/pc.png)](https://github.com/Berad0o/Projeto-Winee)
 
